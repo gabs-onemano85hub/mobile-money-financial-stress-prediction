@@ -1,7 +1,7 @@
 # Mobile Money Financial Stress Prediction Using Machine Learning
 
 ## Project Overview
-This project uses machine learning techniques to predict financial stress among mobile money users. It aims to identify patterns in financial behaviour and develop predictive models that can help detect potential financial difficulties.
+This project leverages machine learning techniques to predict financial stress among mobile money users by identifying hidden patterns in financial behavior. By developing robust predictive models to detect potential financial difficulties early, this initiative enables mobile money providers to offer safer, more responsible loans to underserved populations and deliver proactive financial support.
 
 ## Project Objectives
 - Explore and understand the mobile money dataset.
